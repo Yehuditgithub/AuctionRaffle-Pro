@@ -7105,23 +7105,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\325891919\\.nuget\\packages\\": {},
+    "C:\\Users\\yy058\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\WEB-API-PROJECT\\server\\sale_webapi\\sale_webapi.csproj",
+      "projectUniqueName": "E:\\Projects\\WEB-API-PROJECT\\server\\sale_webapi\\sale_webapi.csproj",
       "projectName": "sale_webapi",
-      "projectPath": "E:\\WEB-API-PROJECT\\server\\sale_webapi\\sale_webapi.csproj",
-      "packagesPath": "C:\\Users\\325891919\\.nuget\\packages\\",
-      "outputPath": "E:\\WEB-API-PROJECT\\server\\sale_webapi\\obj\\",
+      "projectPath": "E:\\Projects\\WEB-API-PROJECT\\server\\sale_webapi\\sale_webapi.csproj",
+      "packagesPath": "C:\\Users\\yy058\\.nuget\\packages\\",
+      "outputPath": "E:\\Projects\\WEB-API-PROJECT\\server\\sale_webapi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\325891919\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\yy058\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -7130,6 +7130,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -7228,11 +7229,21 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.101\\RuntimeIdentifierGraph.json"
       }
     }
   },
   "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
     {
       "code": "NU1902",
       "level": "Warning",
